@@ -1,0 +1,108 @@
+
+> aria_tmp@0.1.0 lint /home/sundar/Desktop/Works/aria
+> eslint
+
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/analyze-answer/route.ts
+  22:64  warning  'questionNumber' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/ats-check/ats-check.test.ts
+  93:11  warning  'eqMock' is assigned a value but never used      @typescript-eslint/no-unused-vars
+  98:11  warning  'selectMock' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/parse-resume/route.ts
+  95:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/tts/tts.test.ts
+  16:10  warning  'decrypt' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/resumes/upload/route.ts
+  4:29  warning  'extractPDFText' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/dashboard/analytics/page.tsx
+  7:10  warning  'formatRelativeTime' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/dashboard/settings/settings.test.tsx
+  44:25  warning  'createSupabaseServerClient' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/components/billing/BillingClient.tsx
+  34:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/components/dashboard/SettingsClient.tsx
+  69:24  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/home/sundar/Desktop/Works/aria/src/components/dashboard/SettingsClient.tsx:69:24
+  67 |   })
+  68 |
+> 69 |   const careerStatus = watch('career_status')
+     |                        ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  70 |   const experienceLevel = watch('experience_level')
+  71 |   const selectedSkills = watch('skills')
+  72 |  react-hooks/incompatible-library
+
+/home/sundar/Desktop/Works/aria/src/components/interview/InterviewConfigModal.tsx
+   75:24  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/home/sundar/Desktop/Works/aria/src/components/interview/InterviewConfigModal.tsx:75:24
+  73 |   })
+  74 |
+> 75 |   const selectedType = watch('interview_type')
+     |                        ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  76 |   const selectedDifficulty = watch('difficulty')
+  77 |   const selectedQuestions = watch('total_questions')
+  78 |  react-hooks/incompatible-library
+  239:26  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      react/no-unescaped-entities
+
+/home/sundar/Desktop/Works/aria/src/components/interview/PreflightCheck.tsx
+  41:10  warning  'faceCheckViolation' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/components/interview/ShareButton.tsx
+  39:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/components/onboarding/CareerDetailsForm.tsx
+  86:24  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/home/sundar/Desktop/Works/aria/src/components/onboarding/CareerDetailsForm.tsx:86:24
+  84 |   })
+  85 |
+> 86 |   const careerStatus = watch('career_status')
+     |                        ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  87 |   const experienceLevel = watch('experience_level')
+  88 |   const selectedSkills = watch('skills')
+  89 |  react-hooks/incompatible-library
+
+/home/sundar/Desktop/Works/aria/src/components/resume/ResumePageClient.tsx
+  227:34  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/hooks/useInterview.ts
+   43:3  warning  'initialInterview' is defined but never used                                                                    @typescript-eslint/no-unused-vars
+   60:5  warning  'setTranscript' is assigned a value but never used                                                              @typescript-eslint/no-unused-vars
+  203:6  warning  React Hook useCallback has a missing dependency: 'questions'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/home/sundar/Desktop/Works/aria/src/hooks/useVoiceRecorder.ts
+  133:18  warning  '_' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/lib/ai/pdf-utils.test.ts
+  10:15  warning  'options' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/lib/ai/resume-parser.ts
+  143:12  warning  '_err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/lib/supabase/mock.ts
+   59:51  warning  '_options' is defined but never used    @typescript-eslint/no-unused-vars
+   97:47  warning  '_expiresIn' is defined but never used  @typescript-eslint/no-unused-vars
+  121:31  warning  'password' is defined but never used    @typescript-eslint/no-unused-vars
+  141:53  warning  '_password' is defined but never used   @typescript-eslint/no-unused-vars
+  212:18  warning  '_fields' is defined but never used     @typescript-eslint/no-unused-vars
+  225:35  warning  '_opt' is defined but never used        @typescript-eslint/no-unused-vars
+  392:22  warning  '_fields' is defined but never used     @typescript-eslint/no-unused-vars
+
+✖ 29 problems (1 error, 28 warnings)
+
+ ELIFECYCLE  Command failed with exit code 1.

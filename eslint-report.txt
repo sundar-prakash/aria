@@ -1,0 +1,100 @@
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/analyze-answer/route.ts
+  22:64  warning  'questionNumber' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/ats-check/ats-check.test.ts
+  93:11  warning  'eqMock' is assigned a value but never used      @typescript-eslint/no-unused-vars
+  98:11  warning  'selectMock' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/parse-resume/route.ts
+  95:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/ai/tts/tts.test.ts
+  16:10  warning  'decrypt' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/api/resumes/upload/route.ts
+  4:29  warning  'extractPDFText' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/dashboard/analytics/page.tsx
+  7:10  warning  'formatRelativeTime' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/app/dashboard/settings/settings.test.tsx
+  44:25  warning  'createSupabaseServerClient' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/components/dashboard/SettingsClient.tsx
+  69:24  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/home/sundar/Desktop/Works/aria/src/components/dashboard/SettingsClient.tsx:69:24
+  67 |   })
+  68 |
+> 69 |   const careerStatus = watch('career_status')
+     |                        ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  70 |   const experienceLevel = watch('experience_level')
+  71 |   const selectedSkills = watch('skills')
+  72 |  react-hooks/incompatible-library
+
+/home/sundar/Desktop/Works/aria/src/components/interview/InterviewConfigModal.tsx
+  74:24  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/home/sundar/Desktop/Works/aria/src/components/interview/InterviewConfigModal.tsx:74:24
+  72 |   })
+  73 |
+> 74 |   const selectedType = watch('interview_type')
+     |                        ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  75 |   const selectedDifficulty = watch('difficulty')
+  76 |   const selectedQuestions = watch('total_questions')
+  77 |  react-hooks/incompatible-library
+
+/home/sundar/Desktop/Works/aria/src/components/interview/InterviewRoom.tsx
+  106:6  warning  React Hook useEffect has a missing dependency: 'cameraStream'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/home/sundar/Desktop/Works/aria/src/components/onboarding/CareerDetailsForm.tsx
+  86:24  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+/home/sundar/Desktop/Works/aria/src/components/onboarding/CareerDetailsForm.tsx:86:24
+  84 |   })
+  85 |
+> 86 |   const careerStatus = watch('career_status')
+     |                        ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  87 |   const experienceLevel = watch('experience_level')
+  88 |   const selectedSkills = watch('skills')
+  89 |  react-hooks/incompatible-library
+
+/home/sundar/Desktop/Works/aria/src/components/onboarding/CareerOnboardingFields.tsx
+  20:3  warning  'errors' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/hooks/__tests__/useInterview.test.tsx
+  43:5  error  Unexpected aliasing of 'this' to local variable  @typescript-eslint/no-this-alias
+
+/home/sundar/Desktop/Works/aria/src/hooks/useInterview.ts
+   43:3  warning  'initialInterview' is defined but never used                                                                    @typescript-eslint/no-unused-vars
+   60:5  warning  'setTranscript' is assigned a value but never used                                                              @typescript-eslint/no-unused-vars
+  203:6  warning  React Hook useCallback has a missing dependency: 'questions'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/home/sundar/Desktop/Works/aria/src/hooks/useVoiceRecorder.ts
+  104:18  warning  '_' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/lib/ai/resume-parser.ts
+  58:12  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/lib/supabase/mock.ts
+    1:15  warning  'SupabaseClient' is defined but never used  @typescript-eslint/no-unused-vars
+    2:15  warning  'Database' is defined but never used        @typescript-eslint/no-unused-vars
+   57:51  warning  'options' is defined but never used         @typescript-eslint/no-unused-vars
+   95:47  warning  'expiresIn' is defined but never used       @typescript-eslint/no-unused-vars
+  119:31  warning  'password' is defined but never used        @typescript-eslint/no-unused-vars
+  209:18  warning  'fields' is defined but never used          @typescript-eslint/no-unused-vars
+  222:35  warning  'opt' is defined but never used             @typescript-eslint/no-unused-vars
+  377:22  warning  'fields' is defined but never used          @typescript-eslint/no-unused-vars
+
+/home/sundar/Desktop/Works/aria/src/lib/supabase/queries/resumes.ts
+  3:10  warning  'createSupabaseServerClient' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 28 problems (1 error, 27 warnings)
+
